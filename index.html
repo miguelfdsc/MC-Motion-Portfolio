@@ -519,7 +519,6 @@ footer a:hover{color:var(--on)}
 // teaser (plays in the featured block instead of the first video), hero (muted looping banner at the top of the case page, title over it).
 const V = (slug, ar, cap, poster) => ({src:`vid/${slug}.mp4`, ar, cap, thumb:`img/thumbs/${poster}.webp`});
 const PROJECTS = [
-  // TODO(Miguel): o vídeo vai ser alterado; substituir vid/stan-smith.mp4, o loop e o poster quando houver a versão nova
   {slug:"stan-smith", feat:true, badge:"3D", title:"Stan Smith", sub:{pt:"Filme de produto 3D",en:"3D product film"}, client:"Adidas Originals", market:"Blender", year:"2026",
    c1:"#1f5a2c", c2:"#f4f1ea", ac:"#3fa34d", tags:["3d","brand"], thumb:"img/thumbs/stan-smith.webp", loop:"vid/loop/stan-smith.mp4",
    videos:[V("stan-smith","16/9",{pt:"Filme",en:"Film"},"stan-smith")],
