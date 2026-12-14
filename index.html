@@ -422,7 +422,7 @@ footer a:hover{color:var(--on)}
       <span class="cm tl"></span><span class="cm tr"></span><span class="cm bl"></span><span class="cm br"></span>
     </div>
     <div class="hero-foot">
-      <p class="lede" data-i18n="lede">Motion designer em Portugal, com mais de dois anos de agência. Animo campanhas para <b>Adidas, Decathlon e Buondi</b>, para redes sociais, OOH e LED Storefront, entre o After Effects e a produção com IA.</p>
+      <p class="lede" data-i18n="lede">Motion designer em Portugal, com mais de dois anos de agência. Animo campanhas para <b>Adidas, Decathlon e Buondi</b>, para redes sociais, OOH e LED Storefront, entre o After Effects, o Blender e a produção com IA.</p>
       <div class="cta">
         <a class="btn solid" href="#work" data-i18n="cta.work">Ver trabalho ↓</a>
         <a class="btn" href="#contact" data-i18n="cta.contact">Falar comigo</a>
@@ -519,6 +519,25 @@ footer a:hover{color:var(--on)}
 // teaser (plays in the featured block instead of the first video), hero (muted looping banner at the top of the case page, title over it).
 const V = (slug, ar, cap, poster) => ({src:`vid/${slug}.mp4`, ar, cap, thumb:`img/thumbs/${poster}.webp`});
 const PROJECTS = [
+  // TODO(Miguel): o vídeo vai ser alterado; substituir vid/stan-smith.mp4, o loop e o poster quando houver a versão nova
+  {slug:"stan-smith", feat:true, badge:"3D", title:"Stan Smith", sub:{pt:"Filme de produto 3D",en:"3D product film"}, client:"Adidas Originals", market:"Austrália", year:"2026",
+   c1:"#1f5a2c", c2:"#f4f1ea", ac:"#3fa34d", tags:["3d","brand"], thumb:"img/thumbs/stan-smith.webp", loop:"vid/loop/stan-smith.mp4",
+   videos:[V("stan-smith","16/9",{pt:"Filme",en:"Film"},"stan-smith")],
+   brief:{pt:"Um campo de ténis que se desenha sozinho, uma chuva de bolas e a Stan Smith em pele croco, do wireframe ao logótipo. Filme de produto 3D com acabamento final em upscale por IA.",
+          en:"A tennis court that draws itself, a shower of balls and the Stan Smith in croc leather, from wireframe to logo. A 3D product film finished with AI upscaling."},
+   role:{pt:["Cena, animação de câmara e iluminação em Blender","Materiais e texturas com UVs (pele croco, relva)","Upscale do render final com IA"],
+         en:["Scene, camera animation and lighting in Blender","Materials and UV texturing (croc leather, turf)","AI upscaling of the final render"]},
+   tools:["Blender","Upscale IA"],
+   credits:[["Agency","WOLT – Energy for Brands"],["Creative Dir.","Francisco Freitas"],["Project Mgr.","Pedro Homem"],["3D / Motion","Miguel Costa"],["Client","Adidas"]]},
+  {slug:"adidas-xmas", feat:true, badge:"3D", title:"Wrapped in Stripes", sub:{pt:"Natal adidas",en:"adidas Holidays"}, client:"Adidas Dubai", market:"Dubai", year:"2026",
+   c1:"#c8102e", c2:"#f1efec", ac:"#ff4a5f", tags:["3d","social","led"], thumb:"img/thumbs/adidas-xmas.webp", loop:"vid/loop/adidas-xmas.mp4",
+   videos:[V("adidas-xmas","16/9","16:9","adidas-xmas"), V("adidas-xmas-9x16","9/16","9:16","adidas-xmas-9x16")],
+   brief:{pt:"Uma fita vermelha que se enrola numa sapatilha adidas e depois escreve “Wrapped in Stripes · Happy Holidays”. Conteúdo digital de Natal para ecrãs e social, em 16:9, 1:1 e 9:16.",
+          en:"A red ribbon that wraps itself into an adidas sneaker, then writes “Wrapped in Stripes · Happy Holidays”. Holiday digital content for screens and social, in 16:9, 1:1 and 9:16."},
+   role:{pt:["Animação das fitas e do lettering em Blender","Iluminação e material de cetim","Renders com alfa e passe de profundidade para composição nos três formatos"],
+         en:["Ribbon and lettering animation in Blender","Lighting and satin material","Renders with alpha and depth passes for compositing in three formats"]},
+   tools:["Blender","After Effects"],
+   credits:[["Agency","WOLT – Energy for Brands"],["Creative Dir.","Francisco Freitas"],["Project Mgr.","Pedro Homem"],["3D / Motion","Miguel Costa"],["Client","Adidas Dubai"]]},
   {slug:"adidas", feat:true, title:"Adidas", sub:{pt:"B2B Bulk Orders",en:"B2B Bulk Orders"}, client:"Adidas Dubai", market:"Dubai", year:"2025",
    c1:"#111111", c2:"#ececec", ac:"#f2f2f2", tags:["brand","2d"], thumb:"img/thumbs/AAYzxHZFV7k.webp",
    teaser:V("adidas-teaser","16/9","Teaser","AAYzxHZFV7k"),
@@ -587,7 +606,16 @@ const PROJECTS = [
           en:"AI-made videos for West Consulting's storefront LED screens: “The only reason we haven't sold houses in the ocean yet is that we're waiting for you.”"},
    role:{pt:["Geração com IA e composição em After Effects para o formato dos ecrãs"],en:["AI generation and After Effects compositing for the screens' format"]},
    tools:["AI video","After Effects"],
-   credits:[["Agency","WOLT – Energy for Brands"],["Creative Dir.","Francisco Freitas"],["Project Mgr.","Inês Mestre / Marina Lourenço"],["Motion","Miguel Costa"],["Copy","Joana Rebelo / Pedro Cristino"],["Client","Century 21 West Consulting"]]}
+   credits:[["Agency","WOLT – Energy for Brands"],["Creative Dir.","Francisco Freitas"],["Project Mgr.","Inês Mestre / Marina Lourenço"],["Motion","Miguel Costa"],["Copy","Joana Rebelo / Pedro Cristino"],["Client","Century 21 West Consulting"]]},
+  {slug:"c21-credito", title:"Century21 – Crédito", sub:{pt:"Reel 3D do processo de crédito",en:"3D reel of the mortgage process"}, client:"Century 21 West Consulting", market:"Portugal", year:"2026",
+   c1:"#2a2a2b", c2:"#e8dcc0", ac:"#e8dcc0", tags:["3d","social"], thumb:"img/thumbs/c21-credito.webp", loop:"vid/loop/c21-credito.mp4",
+   videos:[V("c21-credito","9/16","Reel","c21-credito")],
+   brief:{pt:"Simulação, documentação, formalização: o caminho do crédito habitação como uma fita que se transforma no logótipo da Century 21. Reel vertical para social.",
+          en:"Simulation, paperwork, signing: the mortgage journey as a ribbon road that turns into the Century 21 logo. A vertical reel for social."},
+   role:{pt:["Modelação, animação e câmara em Blender (cena montada com scripts Python)","Tipografia 3D e transição para o logótipo","Sonoplastia"],
+         en:["Modelling, animation and camera in Blender (scene built with Python scripts)","3D typography and logo transition","Sound design"]},
+   tools:["Blender","Python","After Effects"],
+   credits:[["Agency","WOLT – Energy for Brands"],["3D / Motion","Miguel Costa"],["Client","Century 21 West Consulting"]]}
 ];
 // Lab shows the media only (title/d stay for labels and future use). ar = real aspect ratio of the window;
 // sound:true adds the "Ver com som" sticker; vimeo = id, embedded muted on loop until there's an MP4 (then use video + sound instead).
@@ -613,9 +641,10 @@ const BRANDS = [
   {n:"Sical", src:"img/logos/logo sical.svg", h:.5},
   {n:"Nescafé Dolce Gusto", src:"img/logos/logo ndg.svg", h:.72}
 ];
-const FILTERS = [["all",{pt:"Tudo",en:"All"}],["brand",{pt:"Marca",en:"Brand"}],["2d",{pt:"2D",en:"2D"}],["mixed",{pt:"Mixed media",en:"Mixed media"}],["ai",{pt:"IA",en:"AI"}],["social",{pt:"Social",en:"Social"}],["led",{pt:"LED / OOH",en:"LED / OOH"}]];
+const FILTERS = [["all",{pt:"Tudo",en:"All"}],["3d",{pt:"3D",en:"3D"}],["brand",{pt:"Marca",en:"Brand"}],["2d",{pt:"2D",en:"2D"}],["mixed",{pt:"Mixed media",en:"Mixed media"}],["ai",{pt:"IA",en:"AI"}],["social",{pt:"Social",en:"Social"}],["led",{pt:"LED / OOH",en:"LED / OOH"}]];
 const CAPS = [
   [{pt:"Animação de marca",en:"Brand motion"},"After Effects · Illustrator"],
+  [{pt:"3D e produto",en:"3D & product"},"Blender · Luz · Texturas UV"],
   [{pt:"Infografia 2D",en:"2D infographics"},"Data · Explainers"],
   [{pt:"Mixed media",en:"Mixed media"},"Archive · Collage"],
   [{pt:"Vídeo com IA",en:"AI video"},"Kling · Nano Banana · Seedance"],
@@ -663,7 +692,7 @@ const PIXEL = (function(){
 })();
 const I18N = {
   pt:{role:"Motion Designer","nav.work":"Trabalho","nav.about":"Sobre","nav.contact":"Contacto",skip:"Saltar para o trabalho",
-      lede:"Motion designer em Portugal, com mais de dois anos de agência. Animo campanhas para <b>Adidas, Decathlon e Buondi</b>, para redes sociais, OOH e LED Storefront, entre o After Effects e a produção com IA.",
+      lede:"Motion designer em Portugal, com mais de dois anos de agência. Animo campanhas para <b>Adidas, Decathlon e Buondi</b>, para redes sociais, OOH e LED Storefront, entre o After Effects, o Blender e a produção com IA.",
       "cta.work":"Ver trabalho ↓","cta.contact":"Falar comigo",clients:"Clientes: Adidas, Nestlé, Nescafé, Nescafé Dolce Gusto, Buondi, Sical, Lion, Decathlon, Century 21, Effisus, Swee.",
       "eb.work":"Destaques","eb.lab":"Projetos pessoais","eb.about":"Sobre","eb.caps":"Capacidades","eb.contact":"Contacto",
       "work.h":"Trabalho","view.grid":"Grelha","view.list":"Lista",view:"Ver caso",vid:"vídeo",vids:"vídeos","soon.s":"Em breve",feat:"Destaque",case:"Ver caso →",
@@ -676,13 +705,13 @@ const I18N = {
       "egg.done":"Encontraste tudo! Modo recreio ligado: o chão todo às cores.","rec.on":"Recreio ligado","rec.off":"Recreio desligado",
       "lab.p":"Experiências fora do horário: não recomendado a pessoas com epilepsia fotossensível.","about.h":"Sobre","caps.h":"Faço",
       bio1:"Sou motion designer na Wolt – Energy for Brands desde 2024. Trabalho com equipas de direção criativa, design e copy para levar campanhas do storyboard ao ecrã, do Dubai a Corroios.",
-      bio2:"O meu território: infografia 2D e animação de marca, mixed media, audio visualizers e pipelines de vídeo com IA (Seedance, Kling, Nano Banana) finalizados em After Effects. Gosto de ritmo, de sonoplastia e de expressões de AE que poupam horas.",
+      bio2:"O meu território: infografia 2D e animação de marca, 3D em Blender (animação, luz, texturas com UVs), mixed media, audio visualizers e pipelines de vídeo com IA (Seedance, Kling, Nano Banana) finalizados em After Effects. Gosto de ritmo, de sonoplastia e de expressões de AE que poupam horas.",
       "f.base":"Base","f.now":"Agora","f.lang":"Línguas","f.langv":"Português, Inglês","f.open":"Estado","f.openv":"Aberto a novas oportunidades",
       "contact.h":"Vamos pôr<br>coisas a mexer.",copy:"Copiar email",copied:"Copiado ✓",foot:"Feito à mão, pixel a pixel.",top:"↑ Topo",
       close:"← Fechar",prev:"Projeto anterior",nextp:"Projeto seguinte",
       brief:"Brief",myrole:"O meu papel",tools:"Ferramentas",credits:"Créditos",next:"Próximo projeto",watch:"Ver","snd.on":"Ver com som","snd.off":"Silenciar",soon:"Vídeo disponível em breve",open:"Abrir ↗",vimeo:"Ver no Vimeo ↗"},
   en:{role:"Motion Designer","nav.work":"Work","nav.about":"About","nav.contact":"Contact",skip:"Skip to work",
-      lede:"Motion designer based in Portugal, with over two years of agency experience. I animate campaigns for <b>Adidas, Decathlon and Buondi</b> across social media, OOH and LED storefronts, between After Effects and AI-driven production.",
+      lede:"Motion designer based in Portugal, with over two years of agency experience. I animate campaigns for <b>Adidas, Decathlon and Buondi</b> across social media, OOH and LED storefronts, between After Effects, Blender and AI-driven production.",
       "cta.work":"See work ↓","cta.contact":"Get in touch",clients:"Clients: Adidas, Nestlé, Nescafé, Nescafé Dolce Gusto, Buondi, Sical, Lion, Decathlon, Century 21, Effisus, Swee.",
       "eb.work":"Highlights","eb.lab":"Personal projects","eb.about":"About","eb.caps":"Capabilities","eb.contact":"Contact",
       "work.h":"Work","view.grid":"Grid","view.list":"List",view:"View case",vid:"video",vids:"videos","soon.s":"Coming soon",feat:"Featured",case:"View case →",
@@ -695,7 +724,7 @@ const I18N = {
       "egg.done":"You found everything! Playground mode on: the whole floor in colour.","rec.on":"Playground on","rec.off":"Playground off",
       "lab.p":"After-hours experiments: not recommended for people with photosensitive epilepsy.","about.h":"About","caps.h":"I do",
       bio1:"I've been a motion designer at Wolt – Energy for Brands since 2024, working with creative directors, designers and copywriters to take campaigns from storyboard to screen, from Dubai to Corroios.",
-      bio2:"My ground: 2D infographics and brand motion, mixed media, audio visualizers and AI video pipelines (Seedance, Kling, Nano Banana) finished in After Effects. I care about rhythm, sound design and AE expressions that save hours.",
+      bio2:"My ground: 2D infographics and brand motion, 3D in Blender (animation, lighting, UV texturing), mixed media, audio visualizers and AI video pipelines (Seedance, Kling, Nano Banana) finished in After Effects. I care about rhythm, sound design and AE expressions that save hours.",
       "f.base":"Based in","f.now":"Now","f.lang":"Languages","f.langv":"Portuguese, English","f.open":"Status","f.openv":"Open to new opportunities",
       "contact.h":"Let's make<br>things move.",copy:"Copy email",copied:"Copied ✓",foot:"Handmade, pixel by pixel.",top:"↑ Top",
       close:"← Close",prev:"Previous project",nextp:"Next project",
